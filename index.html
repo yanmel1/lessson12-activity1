@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>mount caremale book club</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <style>
+        body {
+            /*first lesson*/
+            background-color: aquamarine;
+        }
+
+        header {
+            /*first lesson*/
+            background-color: aqua;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav {
+            /*first lesson*/
+            background-color: rgb(35, 230, 64);
+            position: sticky;
+            top: 0;
+            z-index: 2;
+        }
+
+        #intro {
+            /*first lesson*/
+            background-color: cyan;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        main-section-content h2 {
+            background-color: deepskyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 5px;
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        footer {
+            /*first lesson*/
+            border: 1px solid black;
+            padding: 20px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        #bestseller h2{
+            padding: 20px;
+        }
+        ol li{
+            margin-bottom: 20px;
+        }
+        #book-reviews p,
+        #book reviews h3{
+                    position:relative;
+                    left: 40%;
+                    width: 400px;
+        }        
+        header,
+        nav,
+        #main-section {
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: blueviolet;
+            font-size: 50px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-decoration: underline;
+            margin: 30px;
+        }
+
+        h2,
+        p {
+            color: #333333;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        tr:last-child {
+            color: cornflowerblue;
+        }
+
+        footer p:first :first-child span {
+            color: darkslateblue;
+        }
+
+        .teacher-info {
+            border-radius: 5px;
+            margin: 10px;
+            width: 400px;
+            box-shadow: 6px 0px 21px -3px #333333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        button {
+            background-color: paleturquoise;
+            color: #000;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 5px;
+            border-radius: 5px;
+            border: none;
+            position: fixed;
+            right: 50px;
+            bottom: 40px;
+        }
+
+        .p1 {
+            text-transform: uppercase;
+        }
+          nav{
+        grid-area:nav;
+    }
+    #intro{
+        grid-area: intro;
+    }
+    #main-section{
+        grid-area: main-section;
+    }
+    #bestsellers{
+        grid-area:bestsellers;
+    }
+    footer{
+        grid-area: footer;
+    }
+    .grid-container{
+        display: grid;
+        grid-template-columns: auto auto auto auto auto;
+        grid-template-areas: "header header header header intro";
+    }
+    </style>
+</head>
+
+<body>
+    <div class="grid-container">
+        <header>
+            <h1>mount caremel book club</h1>
+            <img src="book.jpg" alt="rows of books" width="300" height="300">
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">home</a></li>
+                <li><a href="https://freekidsbooks.org/">resorces</a></li>
+                <li><a href="contact.html">contact us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div id="intro">
+        <h2>welcome to our book club</h2>
+        <p1>it is an online community for book lovers</p1>
+        <p class="p1">it is an online community for book lovers</p>
+    </div>
+    <div id="main section">
+        <div class="main section content">
+            <h2>meet our teacheres</h2>
+            <div id="teacheres">
+                <div class="teacher info"></div>
+                <img src="teacher 1.jfif" alt="teacher image" width="100">
+            </div>
+            <h3>m.semma</h3>
+        </div>
+        <footer>
+            <p><span>contact us:</span>tarnegolet</p>
+            <address>36 main street</address>
+        </footer>
+    </div>
+</body>
+
+</html>
